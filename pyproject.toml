@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-dedup-toolkit"
+version = "0.1.0"
+description = "Find identical images and visually similar pairs in a folder with a read-only local scanner."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["Pillow>=12.2,<14"]
+
+[project.scripts]
+imgdedup = "imgdedup:main"
+
+[tool.setuptools]
+py-modules = ["imgdedup"]
